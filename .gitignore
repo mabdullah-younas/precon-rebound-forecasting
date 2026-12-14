@@ -1,0 +1,39 @@
+# ==============================================================================
+# Excluded Paper Manuscripts, Presentations & Review Documents
+# ==============================================================================
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+reviewer_response_analysis.md
+
+# ==============================================================================
+# Excluded Previous / Legacy Work & Exploratory Notebooks
+# ==============================================================================
+previous work/
+notebooks/
+extract_notebook.py
+update_plots.py
+precon_analysis/dignose.py
+
+# ==============================================================================
+# Raw Dataset & Generated Intermediate Pipeline Artifacts
+# (Users download PRECON locally into precon-house-1-42/ and regenerate results/)
+# ==============================================================================
+precon-house-1-42/
+results/
+
+# ==============================================================================
+# Python Environments, Caches & OS Files
+# ==============================================================================
+.venv/
+venv/
+precon_analysis/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
