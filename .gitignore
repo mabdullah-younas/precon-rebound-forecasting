@@ -1,6 +1,7 @@
 # ==============================================================================
 # Excluded Paper Manuscripts, Presentations & Review Documents
 # ==============================================================================
+_paper/
 *.pdf
 *.docx
 *.doc
@@ -11,6 +12,7 @@ reviewer_response_analysis.md
 # ==============================================================================
 # Excluded Previous / Legacy Work & Exploratory Notebooks
 # ==============================================================================
+_archive/
 previous work/
 notebooks/
 extract_notebook.py
